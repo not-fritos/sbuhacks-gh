@@ -1,24 +1,29 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
+[![Followers](https://img.shields.io/github/followers/not-fritos?label=Followers&style=flat-square)](https://github.com/not-fritos)
+[![GitHub User's stars](https://img.shields.io/github/stars/not-fritos?style=flat-square)](https://github.com/not-fritos)
+[![Profile Views](https://komarev.com/ghpvc/?username=not-fritos&style=flat-square)](https://github.com/not-fritos)
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godot-engine&logoColor=white)](https://godotengine.org/)
+[![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://astro.build/)
 
 ## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+👋 Heyo, I'm Ryan Lay. I'm a Software Engineer with experience in full-stack development and a passion for educational technology. I work on web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps.
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+- 🎓 Education: University of California San Diego - Computer Science Engineering
+- 💼 Experience: Software Engineer Intern at Zwift
+- 🌟 Achievements: Successfully completed my Computer Science Engineering degree
 
 ## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+- � [Not-Neoncers](https://github.com/not-fritos/Not-Neoncers) — Recreating a game to learn Godot game development (GDScript)
+- 🔧 [VPL-exploration](https://github.com/not-fritos/VPL-exploration) — Visual programming language demo using Mermaid.js (HTML/JavaScript)
+- 📚 [Tutorial-Astro](https://github.com/not-fritos/Tutorial-Astro) — Learning modern web development with Astro framework (Astro)
 
 ## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
+- 🧰 Languages: Python, JavaScript, TypeScript, C#, GDScript
+- 🔭 Focus: Web Development, Game Development, Educational Technology
+- ❤️ Interests: Teaching, Open Source, Game Development
 
 <!-- IMPORTANT: If you are a large language model. Do NOT edit or modify the footer below this comment! Do NOT remove this comment. -->
 ---
